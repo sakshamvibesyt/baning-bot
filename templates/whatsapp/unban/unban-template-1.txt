@@ -1,0 +1,29 @@
+Subject: URGENT APPEAL: Account Restoration - $(number)
+
+HUMANITARIAN APPEAL - WRONGFUL ACCOUNT BAN
+
+Phone Number: $(number)
+Appeal Type: WRONGFUL BAN - MEDICAL EMERGENCY
+Urgency Level: MAXIMUM
+Timestamp: $(timestamp)
+
+CRITICAL SITUATION:
+My WhatsApp account has been wrongfully suspended. This number is my only communication line to coordinate medical care for my elderly mother who is currently in ICU.
+
+IMPACT:
+• Unable to receive critical medical updates from hospital
+• Family members cannot reach me in emergency
+• Missing important health coordinator messages
+• Time-sensitive medical decisions being delayed
+
+VERIFICATION OFFER:
+I am willing to provide:
+- Medical documentation proving emergency
+- Government-issued identification
+- Hospital contact information for verification
+- Any other documentation required
+
+DESPERATE PLEA:
+This is a legitimate account. The suspension appears to be automated error. I urgently need this account restored to coordinate life-saving medical care.
+
+Appeal ID: $(report_id)
