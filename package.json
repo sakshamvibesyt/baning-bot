@@ -1,0 +1,19 @@
+{
+  "name": "crittix-ban-bot",
+  "version": "1.0.0",
+  "description": "Crittix Ban/Unban Bot - WhatsApp & Telegram",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.64.0",
+    "nodemailer": "^6.9.7",
+    "axios": "^1.6.2",
+    "chalk": "^4.1.2",
+    "fs-extra": "^11.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
