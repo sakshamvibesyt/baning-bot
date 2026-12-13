@@ -1,0 +1,29 @@
+Subject: APPEAL: Account Restoration Request - $(username)
+
+URGENT ACCOUNT RESTORATION APPEAL
+
+Username: $(username)
+User ID: $(user_id)
+Appeal Type: WRONGFUL SUSPENSION
+Date: $(timestamp)
+
+APPEAL STATEMENT:
+My Telegram account was wrongfully suspended. I am a legitimate user who has not violated any Terms of Service. This suspension appears to be based on false reports or automated error.
+
+ACCOUNT USAGE:
+- Legitimate community participation
+- No spam or harassment activity
+- Compliant with all platform policies
+- Professional communications only
+
+VERIFICATION OFFER:
+I am willing to provide any documentation to verify my identity and legitimate use of the platform.
+
+IMPACT:
+- Unable to access important work communications
+- Professional contacts disrupted
+- Community participation severed
+
+Respectfully requesting immediate review and account restoration.
+
+Appeal Reference: $(report_id)
